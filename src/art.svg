@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="520" height="360" viewBox="0 0 520 360" fill="none">
+<defs>
+ <linearGradient id="bottom" x2=".8" y2="1"><stop stop-color="#96c6ff"/><stop offset=".52" stop-color="#517aff"/><stop offset="1" stop-color="#3351fa"/></linearGradient>
+ <linearGradient id="bevel"><stop stop-color="#4f8dff"/><stop offset=".47" stop-color="#2841e4"/><stop offset=".51" stop-color="#3b66fa"/><stop offset="1" stop-color="#173fdf"/></linearGradient>
+ <linearGradient id="middle" x2=".7" y2="1"><stop stop-color="white"/><stop offset=".54" stop-color="#c5e1ff"/><stop offset="1" stop-color="#82abff"/></linearGradient>
+ <linearGradient id="edge"><stop stop-color="#dfeeff"/><stop offset=".46" stop-color="#87afff"/><stop offset=".51" stop-color="#c3e3ff"/><stop offset="1" stop-color="#729afd"/></linearGradient>
+ <linearGradient id="paper" x2=".6" y2="1"><stop stop-color="#f8fbff"/><stop offset=".48" stop-color="white"/><stop offset="1" stop-color="#e4edff"/></linearGradient>
+ <linearGradient id="pencil" x2="0" y2="1"><stop stop-color="#ff9927"/><stop offset=".21" stop-color="#ffda75"/><stop offset=".42" stop-color="#ffc040"/><stop offset=".6" stop-color="#ff9e1d"/><stop offset="1" stop-color="#f0600a"/></linearGradient>
+ <linearGradient id="metal" x2="0" y2="1"><stop stop-color="#79879f"/><stop offset=".29" stop-color="white"/><stop offset=".58" stop-color="#c5d3e6"/><stop offset="1" stop-color="#6c7693"/></linearGradient>
+ <linearGradient id="rubber" x2="0" y2="1"><stop stop-color="#ff735b"/><stop offset=".26" stop-color="#ffab91"/><stop offset=".6" stop-color="#ff7154"/><stop offset="1" stop-color="#e44838"/></linearGradient>
+ <linearGradient id="wood" x2=".22" y2="1"><stop stop-color="#fff5da"/><stop offset=".46" stop-color="#ffe4a8"/><stop offset="1" stop-color="#e88a39"/></linearGradient>
+ <radialGradient id="ball" cx=".28" cy=".2" r=".79"><stop stop-color="#abcfff"/><stop offset=".55" stop-color="#588bff"/><stop offset="1" stop-color="#2a56f0"/></radialGradient>
+ <filter id="blur" x="-60%" y="-120%" width="220%" height="340%"><feGaussianBlur stdDeviation="13"/></filter>
+ <filter id="soft" x="-60%" y="-120%" width="220%" height="340%"><feGaussianBlur stdDeviation="5"/></filter>
+ <path id="sheet" d="M108 124 220 65Q246 52 272 65L384 124Q411 139 384 154L272 213Q246 226 220 213L108 154Q81 139 108 124Z"/>
+ <path id="thick" d="M94.5 139H397.5V150Q398 158 384 165L272 224Q246 237 220 224L108 165Q94 158 94.5 150Z"/>
+ <path id="spark" d="M0 -21 Q2 -2 17 0 Q2 2 0 21 Q-2 2 -17 0 Q-2 -2 0 -21"/>
+</defs>
+<path d="M112 278C47 294 24 267 55 221S170 128 224 106M342 78C452 54 519 110 395 193M398 201C377 218 344 235 321 245" stroke="#90adff" stroke-width="1.7" stroke-linecap="round" stroke-dasharray="5 7"/>
+<ellipse cx="243" cy="290" rx="130" ry="33" fill="#6688fd" opacity=".23" filter="url(#blur)"/>
+<g transform="translate(0 90)">
+ <use xlink:href="#sheet" transform="translate(0 26)" fill="#275bff" opacity=".27" filter="url(#blur)"/>
+ <use xlink:href="#thick" fill="url(#bevel)"/>
+ <use xlink:href="#sheet" fill="url(#bottom)" stroke="#699fff" stroke-width="1.5"/>
+ <use xlink:href="#sheet" transform="translate(25 -8) scale(.9)" fill="#142fa7" opacity=".4" filter="url(#blur)"/>
+</g>
+<g transform="translate(0 45)">
+ <use xlink:href="#thick" fill="url(#edge)" stroke="#81b0ff"/>
+ <use xlink:href="#sheet" fill="url(#middle)" stroke="#e9f8ff" stroke-width="2"/>
+ <use xlink:href="#sheet" transform="translate(25 -12) scale(.9)" fill="#3c74e6" opacity=".42" filter="url(#blur)"/>
+</g>
+<use xlink:href="#thick" fill="url(#edge)" stroke="#accaff"/>
+<use xlink:href="#sheet" fill="url(#paper)" stroke="#fff" stroke-width="2"/>
+<g transform="matrix(.95 .50 -.95 .50 233 83)">
+ <g fill="#4570ff">
+  <rect width="25" height="25" rx="7"/><rect y="38" width="25" height="25" rx="7"/>
+ </g>
+ <path d="m6 12 5 5 9-10M6 50l5 5 9-10" stroke="white" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round"/>
+ <rect y="76" width="25" height="25" rx="7" stroke="#85a8ff" stroke-width="3"/>
+ <path d="M41 13H125M41 51H113M41 89H96" stroke="#c2d6ff" stroke-width="10" stroke-linecap="round"/>
+</g>
+<path d="M283 181 384 128 393 146 290 188Z" fill="#364dac" opacity=".34" filter="url(#soft)"/>
+<g transform="translate(278 187) rotate(-46)">
+ <path d="M2-3 44-17H55V17H44L2 3Q-3 0 2-3" fill="url(#wood)"/>
+ <path d="m2-3 13-4q-3 7 0 14L2 3Q-3 0 2-3" fill="#273860"/>
+ <path d="M44-17H168V17H44Q34 13 43 7Q33 0 43-7Q34-13 44-17Z" fill="url(#pencil)"/>
+ <path d="M45-7H163" stroke="#ffedaa" stroke-width="2" opacity=".6"/>
+ <path d="M44 7H163" stroke="#ec711e" stroke-width="2" opacity=".45"/>
+ <path d="M181-17H202Q212-17 212 0T202 17H181Z" fill="url(#rubber)"/>
+ <rect x="161" y="-17.5" width="24" height="35" rx="3" fill="url(#metal)"/>
+ <path d="M165-16V16M181-16V16" stroke="#687593" opacity=".55" stroke-width="2"/>
+</g>
+<use xlink:href="#spark" transform="translate(120 71) rotate(10) scale(1.05)" fill="url(#bottom)"/>
+<use xlink:href="#spark" transform="translate(149 52) scale(.46)" fill="#88aaff"/>
+<use xlink:href="#spark" transform="translate(424 255) rotate(8) scale(.85)" fill="#ffb238"/>
+<circle cx="66" cy="195" r="10" fill="url(#ball)"/>
+<circle cx="457" cy="163" r="6" fill="url(#ball)"/>
+<circle cx="161" cy="308" r="4" fill="#90b5ff"/>
+<circle cx="316" cy="42" r="4.5" fill="#ffbb4c"/>
+</svg>

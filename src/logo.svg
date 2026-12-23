@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <title>Академическая шапочка ADAM</title>
+  <defs>
+    <linearGradient id="top" x1="5" y1="9" x2="35" y2="29" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#648EFF"/><stop offset="1" stop-color="#2856F8"/>
+    </linearGradient>
+    <linearGradient id="band" x1="9" x2="39" y1="29" y2="29" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2142C8"/><stop offset=".48" stop-color="#416FFF"/><stop offset="1" stop-color="#1636B0"/>
+    </linearGradient>
+  </defs>
+  <path d="M9 23v9c0 3.5 8.5 7.5 15 7.5s15-4 15-7.5v-9l-15 7z" fill="url(#band)"/>
+  <path d="M2.1 15.4 22 6a4.7 4.7 0 0 1 4 0l19.9 9.4a1.8 1.8 0 0 1 0 3.3L26 28.1a4.7 4.7 0 0 1-4 0L2.1 18.7a1.8 1.8 0 0 1 0-3.3Z" fill="url(#top)"/>
+  <path d="m24 17 18 5.7v9.5" stroke="#FFB228" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="24" cy="17" rx="3.1" ry="2.1" fill="#FFCF59"/>
+  <path d="M42 31c-2.6 0-2.5 4-3 7q3 2 6 0c-.5-3-.4-7-3-7Z" fill="#FFAA14"/>
+  <circle cx="42" cy="31" r="2.4" fill="#FFCA44"/>
+</svg>
